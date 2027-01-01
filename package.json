@@ -1,7 +1,7 @@
 {
   "name": "@memef1f1y/dsh-plugin-tts",
   "description": "Edge TTS 语音大集成插件（本地复刻版）：消息朗读按钮、自动朗读（面板开关）、可拖动朗读悬浮球、语音设置面板（Edge TTS 89 音色分组 / RVC / Index-TTS2 / CosyVoice / Google Cloud TTS）",
-  "version": "0.6.9",
+  "version": "0.7.0",
   "type": "module",
   "engines": {
     "node": ">=22"
